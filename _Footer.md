@@ -1,0 +1,3 @@
+If you have any suggestions for improvements to the documentation, please submit an issue, and if you've got time for it, please help me out by making that improvement!
+
+Furthermore, since Spite is in the alpha stages, things are prone to change quickly and without much notice. While I try to keep the documentation up-to-date, I'm only one guy and I only have so much time. Your patience is appreciated!
